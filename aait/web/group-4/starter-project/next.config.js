@@ -9,4 +9,3 @@ module.exports = {
       domains: ['res.cloudinary.com'],
     },
   };
-  clear
