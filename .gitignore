@@ -163,7 +163,6 @@ Temporary Items
 *.icloud
 
 ### VisualStudioCode ###
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -602,3 +601,4 @@ aait/mobile/group-1/blog_app/linux/flutter/generated_plugins.cmake
 aait/mobile/group-1/blog_app/macos/Flutter/GeneratedPluginRegistrant.swift
 aait/mobile/group-1/blog_app/windows/flutter/generated_plugin_registrant.cc
 aait/mobile/group-1/blog_app/windows/flutter/generated_plugins.cmake
+config.bat
